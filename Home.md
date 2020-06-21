@@ -19,7 +19,5 @@
 
 |  etc  | 
 | ---- |
-|hakoniwa-scenario-samples|
 |athrill-gcc-v850e2m|
-
-asp-athrill-mbed
+|asp-athrill-mbed|
