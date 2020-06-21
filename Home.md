@@ -14,8 +14,8 @@
 
 |  unity  | 
 | ---- |
-|  hakoniwa-Unity-SimpleCar  | 
-|  hakoniwa-Unity-HackEV  | 
+|  hakoniwa-Unity-SimpleCar winで落ちる | 
+|  hakoniwa-Unity-HackEV winで落ちない | 
 
 |  etc  | 
 | ---- |
