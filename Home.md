@@ -1,16 +1,16 @@
 |  athrill共通部分  |  athrillターゲット依存部  |
 | ---- | ---- |
-|  athrill  | athrill-target-v850e2m |
-|    |  athrill-target-ARMv7-A  |
+|  athrill(yk有)  | athrill-target-v850e2m(yk有) |
+|    |  athrill-target-ARMv7-A(yk有)  |
 
 |  ev3rt-athrill  | 
 | ---- |
-|  ev3rt-athrill-v850e2m  |
-|  ev3rt-athrill-ARMv7-A  |
+|  ev3rt-athrill-v850e2m(yk有)  |
+|  ev3rt-athrill-ARMv7-A(yk有)  |
 
 |  senario  | 
 | ---- |
-|hakoniwa-scenario-samples|
+|hakoniwa-scenario-samples(yk有)|
 
 |  unity  | 
 | ---- |
